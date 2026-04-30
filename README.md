@@ -1,4 +1,6 @@
 Hi 👋 My name is Siddique
+
+
 persuing  Bachelor of Computer Science at university of lodz.
 
 🌍  I'm based in lodz, poland
