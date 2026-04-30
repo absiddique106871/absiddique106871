@@ -1,5 +1,8 @@
-- 👋 Hi, I’m @absiddique106871
-- still a learner 
+Hi 👋 My name is Siddique
+persuing  Bachelor of Computer Science at university of lodz.
+
+🌍  I'm based in lodz, poland
+✉️  You can contact me at absiddique106871@gmail.com
 
 
 <!---
