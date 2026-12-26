@@ -1,4 +1,4 @@
-Hi 👋 My name is 𝕊𝕚𝕕𝕕𝕚𝕢𝕦𝕖
+Hi 👋 My name is ABU BAKKAR SIDDIQUE
 
 
 persuing  Bachelor in Computer Science at university of lodz.
